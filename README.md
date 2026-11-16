@@ -32,13 +32,14 @@
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [**BioSync PWA**](https://github.com/Dwaynemaster007/BioSync-PWA) | Cross-platform fitness tracker (web, mobile, PWA) backed by a Django REST API and the WGER exercise database | Next.js · React Native · Django · PostgreSQL · TypeScript |
+| [**BioSync**](https://github.com/Dwaynemaster007/BioSync-PWA) | Fitness and goal tracker: a Django REST API with token auth and a React dashboard for goals, progress and workouts | Django REST · React · Vite · Tailwind · PostgreSQL |
 | [**ALX Project Nexus**](https://github.com/Dwaynemaster007/alx-project-nexus) | Capstone knowledge hub for the ALX ProDev Frontend & Backend programmes | React · Django · GraphQL · Docker |
 | [**ShelfScout**](https://github.com/Dwaynemaster007/wdd330-shelfscout) · [live](https://wdd330-shelfscout.onrender.com/) | Book discovery and reading-list app using the Open Library and Google Books APIs | Vanilla JS · Vite |
 | [**Books API**](https://github.com/Dwaynemaster007/cse341-books) · [docs](https://cse341-books-dteq.onrender.com/api-docs) | REST web service for books and authors with Swagger docs | Node.js · Express · MongoDB |
 | [**Kizuna Rail**](https://github.com/Dwaynemaster007/cse341-team-project) | Team brownfield project: refactoring and debugging a railway booking site | Express · MongoDB · Vitest |
 | [**WDD 430 Portfolio**](https://github.com/Dwaynemaster007/wdd430-portfolio) · [live](https://wdd430-portfolio-mauve-omega.vercel.app/) | Portfolio site built with the App Router | Next.js · TypeScript · Tailwind |
-| [**Campus Room Allocator**](https://github.com/Dwaynemaster007/Campus-Room-Allocator) | Manages student room allocations by year level | PHP · MySQL |
+| [**Campus Room Allocator**](https://github.com/Dwaynemaster007/Campus-Room-Allocator) | Campus housing system with year-level room recommendations, roommate matching and admin allocation | PHP · MySQL · Chart.js |
+| [**GraphQL CRM**](https://github.com/Dwaynemaster007/alx-backend-graphql_crm) | Customer, product and order API with filtering, bulk mutations, cron jobs and Celery reports | Django · Graphene · Celery |
 
 ---
 
