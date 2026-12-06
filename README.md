@@ -28,6 +28,19 @@
 
 ---
 
+## 🧭 The path
+
+I'm building toward quantitative finance, which sits at the intersection of four skills, so I'm learning each one properly instead of picking one:
+
+- 💰 **Finance:** BCom Accounting & Finance, Pricing Analyst at FNB Eswatini, CFI FMVA®, CMSA® and CBCA®
+- 📐 **Math:** MSc Financial Engineering (WorldQuant University), with a long-term goal of teaching mathematics
+- 💻 **Programming:** full-stack software engineering through a BSc in Software Development (BYU-Idaho) and a BSc in Computer Science (University of the People)
+- 📊 **Data science:** DataCamp Data Scientist and Data Engineer, ALX Data Science and Data Engineering
+
+The repositories below are the programming leg of that path.
+
+---
+
 ## 🚀 Featured projects
 
 | Project | What it is | Stack |
