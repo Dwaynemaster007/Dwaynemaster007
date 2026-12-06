@@ -53,6 +53,10 @@ The repositories below are the programming leg of that path.
 | [**WDD 430 Portfolio**](https://github.com/Dwaynemaster007/wdd430-portfolio) · [live](https://wdd430-portfolio-mauve-omega.vercel.app/) | Portfolio site built with the App Router | Next.js · TypeScript · Tailwind |
 | [**Campus Room Allocator**](https://github.com/Dwaynemaster007/Campus-Room-Allocator) | Campus housing system with year-level room recommendations, roommate matching and admin allocation | PHP · MySQL · Chart.js |
 | [**GraphQL CRM**](https://github.com/Dwaynemaster007/alx-backend-graphql_crm) | Customer, product and order API with filtering, bulk mutations, cron jobs and Celery reports | Django · Graphene · Celery |
+| [**Option Pricing Toolkit**](https://github.com/Dwaynemaster007/option-pricing-toolkit) | Black-Scholes-Merton pricing, Greeks, implied volatility, binomial and Monte Carlo methods, with tests | Python · NumPy · SciPy |
+| [**Bond Analytics**](https://github.com/Dwaynemaster007/bond-analytics) | Bond price, yield to maturity, duration and convexity | Python · SciPy |
+| [**Nelson-Siegel Yield Curve**](https://github.com/Dwaynemaster007/yield-curve-nelson-siegel) | Yield curve fitting, discount factors and forward rates (illustrative data) | Python · NumPy · SciPy |
+| [**Risk-Based Loan Pricing**](https://github.com/Dwaynemaster007/risk-based-loan-pricing) | Minimum loan rate from funding cost, expected loss, opex and cost of equity, with RAROC (made-up assumptions) | Python |
 
 ---
 
