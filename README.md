@@ -57,6 +57,7 @@ The repositories below are the programming leg of that path.
 | [**Bond Analytics**](https://github.com/Dwaynemaster007/bond-analytics) | Bond price, yield to maturity, duration and convexity | Python · SciPy |
 | [**Nelson-Siegel Yield Curve**](https://github.com/Dwaynemaster007/yield-curve-nelson-siegel) | Yield curve fitting, discount factors and forward rates (illustrative data) | Python · NumPy · SciPy |
 | [**Risk-Based Loan Pricing**](https://github.com/Dwaynemaster007/risk-based-loan-pricing) | Minimum loan rate from funding cost, expected loss, opex and cost of equity, with RAROC (made-up assumptions) | Python |
+| [**VaR and Expected Shortfall**](https://github.com/Dwaynemaster007/var-expected-shortfall) | Historical, normal and Monte Carlo VaR and ES with a Kupiec backtest (simulated data) | Python · NumPy · SciPy |
 
 ---
 
